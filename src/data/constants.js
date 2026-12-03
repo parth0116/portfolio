@@ -2,7 +2,7 @@ export const Bio = {
   name: "Parth Patel",
   roles: ["Full Stack Developer"],
   description:
-    "I am a motivated and versatile individual, always eager to take on new challenges. With a passion for learning I am dedicated to delivering high-quality results. With a positive attitude and a growth mindset, I am ready to make a meaningful contribution and achieve great things.",
+    "I build thoughtful, responsive web applications that bring together clean user experiences and dependable functionality. With hands-on experience across React, JavaScript, TypeScript, Node.js, Express and modern databases, I enjoy turning real-world requirements into practical, maintainable solutions—from intuitive interfaces to API-driven features. I value clear problem-solving, continuous learning and writing code that is easy to understand, improve and scale. I’m now looking to contribute to a collaborative engineering team, take ownership of meaningful features and keep growing as a full-stack developer.",
   github: "https://github.com/parth0116",
   resume:
     "https://drive.google.com/file/d/1pVRYcYShy5xDLSvaxO51N4wA9moJQAD3/view?usp=drive_link",
